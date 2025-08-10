@@ -4,7 +4,7 @@ class Bookes {
     String title;
     String author;
     int year;
-    double rating;
+    double rate;
 
     public Bookes(String title, String author, int year, double rate) {
         this.title = title;
