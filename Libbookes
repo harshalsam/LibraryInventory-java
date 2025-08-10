@@ -6,15 +6,15 @@ class Bookes {
     int year;
     double rating;
 
-    public Bookes(String title, String author, int year, double rating) {
+    public Bookes(String title, String author, int year, double rate) {
         this.title = title;
         this.author = author;
         this.year = year;
-        this.rating = rating;
+        this.rate = rate;
     }
 
     public void showDetails() {
-        System.out.println("Title: " + title + ", Author: " + author + ", Year: " + year + ", Rating: " + rating + "/5");
+        System.out.println("Title: " + title + ", Author: " + author + ", Year: " + year + ", Rate: " + rate);
     }
 }
 
@@ -42,9 +42,9 @@ public class LibBookes {
 
         Lib myLib = new Lib();
 
-        Bookes b1 = new Bookes("The Alchemist", "Paulo Coelho", 1988, 4.7);
-        Bookes b2 = new Bookes("Wings of Fire", "A.P.J. Abdul Kalam", 1999, 4.9);
-        Bookes b3 = new Bookes("Java Basics", "James Gosling", 1995, 4.5);
+        Bookes b1 = new Bookes("The Alchemist", "Paulo Coelho", 1988, 99$);
+        Bookes b2 = new Bookes("Wings of Fire", "A.P.J. Abdul Kalam", 1999, 121$);
+        Bookes b3 = new Bookes("Java Basics", "James Gosling", 1995, 85$);
 
         myLib.addBook(b1);
         myLib.addBook(b2);
